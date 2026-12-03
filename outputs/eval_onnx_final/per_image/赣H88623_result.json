@@ -1,0 +1,51 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\yellow\\赣H88623.jpg",
+  "image_width": 375,
+  "image_height": 500,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "赣H88623",
+      "formatted": "赣H·88623",
+      "color": "黄牌",
+      "color_confidence": 0.8924,
+      "char_count": 7,
+      "recognition_confidence": 0.9046,
+      "detection_confidence": 0.8134,
+      "box_xyxy": [
+        122.21,
+        143.44,
+        286.77,
+        195.88
+      ],
+      "quad": [
+        [
+          112.52,
+          144.29
+        ],
+        [
+          263.93,
+          136.05
+        ],
+        [
+          288.65,
+          192.71
+        ],
+        [
+          125.91,
+          200.95
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          2,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "赣H88623_plate_1.jpg"
+    }
+  ]
+}

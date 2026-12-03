@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\normal\\辽B5705D.jpg",
+  "image_width": 400,
+  "image_height": 300,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "辽B5705D",
+      "formatted": "辽B·5705D",
+      "color": "蓝牌",
+      "color_confidence": 0.8636,
+      "char_count": 7,
+      "recognition_confidence": 0.9963,
+      "detection_confidence": 0.7956,
+      "box_xyxy": [
+        134.26,
+        176.03,
+        249.97,
+        206.98
+      ],
+      "quad": [
+        [
+          117.86,
+          166.28
+        ],
+        [
+          265.14,
+          166.28
+        ],
+        [
+          265.14,
+          215.72
+        ],
+        [
+          117.86,
+          215.72
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          26,
+          43
+        ],
+        [
+          44,
+          62
+        ],
+        [
+          73,
+          88
+        ],
+        [
+          92,
+          108
+        ],
+        [
+          111,
+          128
+        ],
+        [
+          131,
+          148
+        ],
+        [
+          150,
+          167
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "辽B5705D_plate_1.jpg"
+    }
+  ]
+}

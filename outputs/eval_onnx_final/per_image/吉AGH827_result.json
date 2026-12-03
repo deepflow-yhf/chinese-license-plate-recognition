@@ -1,0 +1,51 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\normal\\吉AGH827.jpg",
+  "image_width": 400,
+  "image_height": 300,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "吉AGH827",
+      "formatted": "吉A·GH827",
+      "color": "蓝牌",
+      "color_confidence": 0.6179,
+      "char_count": 7,
+      "recognition_confidence": 0.9697,
+      "detection_confidence": 0.8011,
+      "box_xyxy": [
+        146.92,
+        102.38,
+        259.09,
+        141.32
+      ],
+      "quad": [
+        [
+          145.0,
+          98.0
+        ],
+        [
+          260.0,
+          98.0
+        ],
+        [
+          260.0,
+          144.0
+        ],
+        [
+          145.0,
+          144.0
+        ]
+      ],
+      "rectify_method": "box_fallback",
+      "char_boxes_x": [
+        [
+          3,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "吉AGH827_plate_1.jpg"
+    }
+  ]
+}

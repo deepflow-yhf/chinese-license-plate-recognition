@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\normal\\川A29922.jpg",
+  "image_width": 400,
+  "image_height": 300,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "川A29922",
+      "formatted": "川A·29922",
+      "color": "蓝牌",
+      "color_confidence": 0.7163,
+      "char_count": 7,
+      "recognition_confidence": 0.9968,
+      "detection_confidence": 0.8256,
+      "box_xyxy": [
+        152.2,
+        181.31,
+        259.49,
+        215.48
+      ],
+      "quad": [
+        [
+          153.39,
+          177.35
+        ],
+        [
+          265.66,
+          179.41
+        ],
+        [
+          272.87,
+          217.52
+        ],
+        [
+          143.09,
+          224.73
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          10,
+          16
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          21,
+          28
+        ],
+        [
+          32,
+          46
+        ],
+        [
+          57,
+          88
+        ],
+        [
+          77,
+          95
+        ],
+        [
+          99,
+          118
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "川A29922_plate_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\yellow\\鲁H60A53.jpg",
+  "image_width": 500,
+  "image_height": 375,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "鲁H60A53",
+      "formatted": "鲁H·60A53",
+      "color": "黄牌",
+      "color_confidence": 0.9331,
+      "char_count": 7,
+      "recognition_confidence": 0.9958,
+      "detection_confidence": 0.017,
+      "box_xyxy": [
+        191.07,
+        209.67,
+        286.95,
+        242.3
+      ],
+      "quad": [
+        [
+          191.07,
+          212.73
+        ],
+        [
+          283.89,
+          209.67
+        ],
+        [
+          286.95,
+          242.3
+        ],
+        [
+          192.09,
+          242.3
+        ]
+      ],
+      "rectify_method": "color_fallback",
+      "char_boxes_x": [
+        [
+          14,
+          34
+        ],
+        [
+          39,
+          60
+        ],
+        [
+          74,
+          93
+        ],
+        [
+          98,
+          118
+        ],
+        [
+          122,
+          139
+        ],
+        [
+          144,
+          164
+        ],
+        [
+          167,
+          185
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "鲁H60A53_plate_1.jpg"
+    }
+  ]
+}

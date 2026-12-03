@@ -1,0 +1,9 @@
+{
+  "total": 28,
+  "detected": 28,
+  "detection_rate": 1.0,
+  "exact_correct": 28,
+  "exact_accuracy": 1.0,
+  "char_accuracy": 1.0,
+  "failures": []
+}

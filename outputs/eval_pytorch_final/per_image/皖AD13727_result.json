@@ -1,0 +1,79 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\green\\皖AD13727.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "皖AD13727",
+      "formatted": "皖A·D13727",
+      "color": "绿牌",
+      "color_confidence": 0.6521,
+      "char_count": 8,
+      "recognition_confidence": 0.9701,
+      "detection_confidence": 0.7989,
+      "box_xyxy": [
+        152.59,
+        514.78,
+        506.36,
+        624.2
+      ],
+      "quad": [
+        [
+          134.11,
+          507.58
+        ],
+        [
+          554.34,
+          506.55
+        ],
+        [
+          554.34,
+          601.31
+        ],
+        [
+          103.21,
+          609.55
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          21,
+          32
+        ],
+        [
+          29,
+          40
+        ],
+        [
+          40,
+          56
+        ],
+        [
+          65,
+          82
+        ],
+        [
+          85,
+          97
+        ],
+        [
+          99,
+          114
+        ],
+        [
+          132,
+          147
+        ],
+        [
+          149,
+          164
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "皖AD13727_plate_1.jpg"
+    }
+  ]
+}

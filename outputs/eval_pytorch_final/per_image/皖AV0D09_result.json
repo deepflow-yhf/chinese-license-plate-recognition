@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\tilt\\皖AV0D09.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "皖AV0D09",
+      "formatted": "皖A·V0D09",
+      "color": "蓝牌",
+      "color_confidence": 0.8886,
+      "char_count": 7,
+      "recognition_confidence": 0.9965,
+      "detection_confidence": 0.8202,
+      "box_xyxy": [
+        366.2,
+        344.37,
+        517.56,
+        445.81
+      ],
+      "quad": [
+        [
+          354.66,
+          376.49
+        ],
+        [
+          508.13,
+          342.5
+        ],
+        [
+          511.22,
+          407.39
+        ],
+        [
+          365.99,
+          449.62
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          10,
+          35
+        ],
+        [
+          34,
+          55
+        ],
+        [
+          74,
+          96
+        ],
+        [
+          94,
+          118
+        ],
+        [
+          116,
+          141
+        ],
+        [
+          140,
+          163
+        ],
+        [
+          165,
+          185
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "皖AV0D09_plate_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\tilt\\闽CYX660.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "闽CYX660",
+      "formatted": "闽C·YX660",
+      "color": "蓝牌",
+      "color_confidence": 0.8471,
+      "char_count": 7,
+      "recognition_confidence": 0.9856,
+      "detection_confidence": 0.7685,
+      "box_xyxy": [
+        342.08,
+        374.93,
+        472.0,
+        463.27
+      ],
+      "quad": [
+        [
+          350.5,
+          402.55
+        ],
+        [
+          468.95,
+          375.77
+        ],
+        [
+          464.83,
+          435.51
+        ],
+        [
+          323.72,
+          458.17
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          0,
+          28
+        ],
+        [
+          28,
+          55
+        ],
+        [
+          55,
+          82
+        ],
+        [
+          82,
+          110
+        ],
+        [
+          110,
+          137
+        ],
+        [
+          137,
+          164
+        ],
+        [
+          164,
+          192
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "闽CYX660_plate_1.jpg"
+    }
+  ]
+}

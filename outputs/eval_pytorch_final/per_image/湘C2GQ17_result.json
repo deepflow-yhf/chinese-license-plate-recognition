@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\tilt\\湘C2GQ17.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "湘C2GQ17",
+      "formatted": "湘C·2GQ17",
+      "color": "蓝牌",
+      "color_confidence": 0.9656,
+      "char_count": 7,
+      "recognition_confidence": 0.9896,
+      "detection_confidence": 0.0263,
+      "box_xyxy": [
+        311.32,
+        405.52,
+        600.99,
+        675.82
+      ],
+      "quad": [
+        [
+          311.32,
+          405.52
+        ],
+        [
+          600.99,
+          540.16
+        ],
+        [
+          562.23,
+          675.82
+        ],
+        [
+          318.46,
+          507.52
+        ]
+      ],
+      "rectify_method": "color_fallback",
+      "char_boxes_x": [
+        [
+          7,
+          31
+        ],
+        [
+          36,
+          58
+        ],
+        [
+          75,
+          96
+        ],
+        [
+          101,
+          121
+        ],
+        [
+          125,
+          143
+        ],
+        [
+          153,
+          158
+        ],
+        [
+          166,
+          180
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "湘C2GQ17_plate_1.jpg"
+    }
+  ]
+}

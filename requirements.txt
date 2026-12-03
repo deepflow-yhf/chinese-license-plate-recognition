@@ -1,0 +1,15 @@
+# 训练 / 导出 / 打包依赖（Python 3.10 - 3.13）
+# GPU 训练需要与本机 CUDA 匹配的 PyTorch，建议先按 pytorch.org 安装 torch/torchvision。
+ultralytics>=8.3,<9
+torch>=2.0
+torchvision>=0.15
+opencv-python>=4.8
+numpy>=1.24
+pillow>=10.0
+pyyaml>=6.0
+tqdm>=4.65
+polars<2
+onnx>=1.15
+onnxscript>=0.2
+onnxruntime>=1.16
+pyinstaller>=6.0

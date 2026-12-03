@@ -1,0 +1,83 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\yellow\\冀FH2001.jpg",
+  "image_width": 500,
+  "image_height": 375,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "冀FH2001",
+      "formatted": "冀F·H2001",
+      "color": "黄牌",
+      "color_confidence": 0.949,
+      "char_count": 7,
+      "recognition_confidence": 0.9371,
+      "detection_confidence": 0.7804,
+      "box_xyxy": [
+        185.97,
+        252.64,
+        297.36,
+        293.36
+      ],
+      "quad": [
+        [
+          182.34,
+          257.55
+        ],
+        [
+          293.58,
+          254.46
+        ],
+        [
+          297.7,
+          288.45
+        ],
+        [
+          183.37,
+          291.54
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          2,
+          12
+        ],
+        [
+          15,
+          40
+        ],
+        [
+          46,
+          76
+        ],
+        [
+          90,
+          100
+        ],
+        [
+          109,
+          119
+        ],
+        [
+          124,
+          150
+        ],
+        [
+          155,
+          215
+        ],
+        [
+          226,
+          241
+        ],
+        [
+          245,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "冀FH2001_plate_1.jpg"
+    }
+  ]
+}

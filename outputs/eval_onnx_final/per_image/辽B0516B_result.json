@@ -1,0 +1,51 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\normal\\辽B0516B.jpg",
+  "image_width": 400,
+  "image_height": 300,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "辽B0516B",
+      "formatted": "辽B·0516B",
+      "color": "蓝牌",
+      "color_confidence": 0.8193,
+      "char_count": 7,
+      "recognition_confidence": 0.9911,
+      "detection_confidence": 0.8298,
+      "box_xyxy": [
+        144.53,
+        129.31,
+        270.83,
+        172.39
+      ],
+      "quad": [
+        [
+          126.66,
+          116.09
+        ],
+        [
+          287.34,
+          116.09
+        ],
+        [
+          287.34,
+          179.95
+        ],
+        [
+          126.66,
+          176.86
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          2,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "辽B0516B_plate_1.jpg"
+    }
+  ]
+}

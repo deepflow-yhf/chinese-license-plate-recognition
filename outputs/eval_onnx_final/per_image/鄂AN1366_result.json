@@ -1,0 +1,59 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\normal\\鄂AN1366.jpg",
+  "image_width": 640,
+  "image_height": 480,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "鄂AN1366",
+      "formatted": "鄂A·N1366",
+      "color": "蓝牌",
+      "color_confidence": 0.6191,
+      "char_count": 7,
+      "recognition_confidence": 0.9855,
+      "detection_confidence": 0.6113,
+      "box_xyxy": [
+        148.67,
+        248.97,
+        418.41,
+        350.71
+      ],
+      "quad": [
+        [
+          143.0,
+          239.0
+        ],
+        [
+          423.0,
+          239.0
+        ],
+        [
+          423.0,
+          360.0
+        ],
+        [
+          143.0,
+          360.0
+        ]
+      ],
+      "rectify_method": "box_fallback",
+      "char_boxes_x": [
+        [
+          2,
+          40
+        ],
+        [
+          43,
+          68
+        ],
+        [
+          77,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "鄂AN1366_plate_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\tilt\\皖AV711V.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "皖AV711V",
+      "formatted": "皖A·V711V",
+      "color": "蓝牌",
+      "color_confidence": 0.8652,
+      "char_count": 7,
+      "recognition_confidence": 0.937,
+      "detection_confidence": 0.005,
+      "box_xyxy": [
+        405.23,
+        481.66,
+        557.33,
+        586.85
+      ],
+      "quad": [
+        [
+          405.23,
+          520.79
+        ],
+        [
+          537.84,
+          481.66
+        ],
+        [
+          557.33,
+          547.72
+        ],
+        [
+          424.72,
+          586.85
+        ]
+      ],
+      "rectify_method": "color_fallback",
+      "char_boxes_x": [
+        [
+          2,
+          79
+        ],
+        [
+          86,
+          184
+        ],
+        [
+          187,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "皖AV711V_plate_1.jpg"
+    }
+  ]
+}

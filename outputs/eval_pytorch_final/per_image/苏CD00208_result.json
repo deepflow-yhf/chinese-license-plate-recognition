@@ -1,0 +1,79 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\green\\苏CD00208.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "苏CD00208",
+      "formatted": "苏C·D00208",
+      "color": "绿牌",
+      "color_confidence": 0.5373,
+      "char_count": 8,
+      "recognition_confidence": 0.9564,
+      "detection_confidence": 0.7897,
+      "box_xyxy": [
+        140.11,
+        536.29,
+        557.09,
+        621.91
+      ],
+      "quad": [
+        [
+          132.0,
+          528.0
+        ],
+        [
+          564.0,
+          528.0
+        ],
+        [
+          564.0,
+          629.0
+        ],
+        [
+          132.0,
+          629.0
+        ]
+      ],
+      "rectify_method": "box_fallback",
+      "char_boxes_x": [
+        [
+          17,
+          34
+        ],
+        [
+          33,
+          53
+        ],
+        [
+          66,
+          87
+        ],
+        [
+          87,
+          106
+        ],
+        [
+          107,
+          127
+        ],
+        [
+          128,
+          147
+        ],
+        [
+          148,
+          167
+        ],
+        [
+          170,
+          188
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "苏CD00208_plate_1.jpg"
+    }
+  ]
+}

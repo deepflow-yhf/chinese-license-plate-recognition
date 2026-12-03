@@ -1,0 +1,71 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\tilt\\皖AX910B.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "皖AX910B",
+      "formatted": "皖A·X910B",
+      "color": "蓝牌",
+      "color_confidence": 0.9083,
+      "char_count": 7,
+      "recognition_confidence": 0.9897,
+      "detection_confidence": 0.0,
+      "box_xyxy": [
+        440.0,
+        476.0,
+        566.0,
+        554.0
+      ],
+      "quad": [
+        [
+          440.0,
+          476.0
+        ],
+        [
+          565.0,
+          476.0
+        ],
+        [
+          565.0,
+          553.0
+        ],
+        [
+          440.0,
+          553.0
+        ]
+      ],
+      "rectify_method": "ocr_search",
+      "char_boxes_x": [
+        [
+          8,
+          26
+        ],
+        [
+          41,
+          66
+        ],
+        [
+          85,
+          108
+        ],
+        [
+          114,
+          141
+        ],
+        [
+          151,
+          161
+        ],
+        [
+          164,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "皖AX910B_plate_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\yellow\\川AX7517.jpg",
+  "image_width": 500,
+  "image_height": 882,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "川AX7517",
+      "formatted": "川A·X7517",
+      "color": "黄牌",
+      "color_confidence": 0.9337,
+      "char_count": 7,
+      "recognition_confidence": 0.9245,
+      "detection_confidence": 0.1044,
+      "box_xyxy": [
+        33.82,
+        214.93,
+        457.12,
+        322.02
+      ],
+      "quad": [
+        [
+          33.82,
+          214.93
+        ],
+        [
+          457.12,
+          221.04
+        ],
+        [
+          432.64,
+          321.01
+        ],
+        [
+          64.42,
+          322.02
+        ]
+      ],
+      "rectify_method": "color_fallback",
+      "char_boxes_x": [
+        [
+          11,
+          36
+        ],
+        [
+          41,
+          65
+        ],
+        [
+          86,
+          110
+        ],
+        [
+          119,
+          143
+        ],
+        [
+          150,
+          176
+        ],
+        [
+          193,
+          200
+        ],
+        [
+          228,
+          243
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "川AX7517_plate_1.jpg"
+    }
+  ]
+}

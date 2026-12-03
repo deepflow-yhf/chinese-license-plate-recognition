@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\yellow\\辽P70466.jpg",
+  "image_width": 375,
+  "image_height": 500,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "辽P70466",
+      "formatted": "辽P·70466",
+      "color": "黄牌",
+      "color_confidence": 0.9589,
+      "char_count": 7,
+      "recognition_confidence": 0.9947,
+      "detection_confidence": 0.7055,
+      "box_xyxy": [
+        152.34,
+        383.5,
+        260.28,
+        419.53
+      ],
+      "quad": [
+        [
+          152.53,
+          389.62
+        ],
+        [
+          251.41,
+          385.51
+        ],
+        [
+          253.47,
+          414.35
+        ],
+        [
+          154.59,
+          420.52
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          0,
+          28
+        ],
+        [
+          28,
+          55
+        ],
+        [
+          55,
+          82
+        ],
+        [
+          82,
+          110
+        ],
+        [
+          110,
+          137
+        ],
+        [
+          137,
+          164
+        ],
+        [
+          164,
+          192
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "辽P70466_plate_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\yellow\\渝A90862.jpg",
+  "image_width": 500,
+  "image_height": 500,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "渝A90862",
+      "formatted": "渝A·90862",
+      "color": "黄牌",
+      "color_confidence": 0.9189,
+      "char_count": 7,
+      "recognition_confidence": 0.9714,
+      "detection_confidence": 0.8136,
+      "box_xyxy": [
+        137.25,
+        407.88,
+        262.74,
+        448.62
+      ],
+      "quad": [
+        [
+          132.06,
+          408.42
+        ],
+        [
+          262.87,
+          406.36
+        ],
+        [
+          265.96,
+          451.67
+        ],
+        [
+          134.12,
+          447.55
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          2,
+          79
+        ],
+        [
+          85,
+          127
+        ],
+        [
+          131,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "渝A90862_plate_1.jpg"
+    }
+  ]
+}

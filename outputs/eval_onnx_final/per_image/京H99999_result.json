@@ -1,0 +1,71 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\normal\\京H99999.jpg",
+  "image_width": 640,
+  "image_height": 480,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "京H99999",
+      "formatted": "京H·99999",
+      "color": "蓝牌",
+      "color_confidence": 0.7279,
+      "char_count": 7,
+      "recognition_confidence": 0.979,
+      "detection_confidence": 0.807,
+      "box_xyxy": [
+        254.65,
+        265.56,
+        400.81,
+        311.49
+      ],
+      "quad": [
+        [
+          234.17,
+          251.91
+        ],
+        [
+          419.57,
+          270.45
+        ],
+        [
+          401.03,
+          314.74
+        ],
+        [
+          270.22,
+          319.89
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          3,
+          52
+        ],
+        [
+          63,
+          84
+        ],
+        [
+          89,
+          112
+        ],
+        [
+          117,
+          143
+        ],
+        [
+          147,
+          175
+        ],
+        [
+          179,
+          235
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "京H99999_plate_1.jpg"
+    }
+  ]
+}

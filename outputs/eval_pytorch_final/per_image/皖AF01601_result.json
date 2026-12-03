@@ -1,0 +1,79 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\green\\皖AF01601.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "皖AF01601",
+      "formatted": "皖A·F01601",
+      "color": "绿牌",
+      "color_confidence": 0.5489,
+      "char_count": 8,
+      "recognition_confidence": 0.9085,
+      "detection_confidence": 0.7564,
+      "box_xyxy": [
+        120.12,
+        498.15,
+        519.46,
+        623.87
+      ],
+      "quad": [
+        [
+          64.59,
+          460.69
+        ],
+        [
+          573.41,
+          460.69
+        ],
+        [
+          573.41,
+          619.31
+        ],
+        [
+          64.59,
+          619.31
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          32,
+          40
+        ],
+        [
+          51,
+          64
+        ],
+        [
+          74,
+          87
+        ],
+        [
+          91,
+          105
+        ],
+        [
+          109,
+          118
+        ],
+        [
+          122,
+          136
+        ],
+        [
+          138,
+          152
+        ],
+        [
+          157,
+          165
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "皖AF01601_plate_1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\tilt\\皖AH7Y07.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "皖AH7Y07",
+      "formatted": "皖A·H7Y07",
+      "color": "蓝牌",
+      "color_confidence": 0.6453,
+      "char_count": 7,
+      "recognition_confidence": 0.9994,
+      "detection_confidence": 0.8075,
+      "box_xyxy": [
+        396.01,
+        430.8,
+        528.33,
+        523.39
+      ],
+      "quad": [
+        [
+          393.0,
+          422.0
+        ],
+        [
+          530.0,
+          422.0
+        ],
+        [
+          530.0,
+          532.0
+        ],
+        [
+          393.0,
+          532.0
+        ]
+      ],
+      "rectify_method": "box_fallback",
+      "char_boxes_x": [
+        [
+          16,
+          35
+        ],
+        [
+          40,
+          57
+        ],
+        [
+          72,
+          94
+        ],
+        [
+          98,
+          116
+        ],
+        [
+          121,
+          135
+        ],
+        [
+          137,
+          156
+        ],
+        [
+          161,
+          176
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "皖AH7Y07_plate_1.jpg"
+    }
+  ]
+}

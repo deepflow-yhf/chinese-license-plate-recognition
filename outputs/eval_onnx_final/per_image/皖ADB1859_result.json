@@ -1,0 +1,67 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\green\\皖ADB1859.jpg",
+  "image_width": 720,
+  "image_height": 1160,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "皖ADB1859",
+      "formatted": "皖A·DB1859",
+      "color": "绿牌",
+      "color_confidence": 0.6189,
+      "char_count": 8,
+      "recognition_confidence": 0.92,
+      "detection_confidence": 0.7553,
+      "box_xyxy": [
+        75.09,
+        514.19,
+        531.11,
+        631.63
+      ],
+      "quad": [
+        [
+          69.09,
+          518.54
+        ],
+        [
+          523.32,
+          531.93
+        ],
+        [
+          593.36,
+          616.39
+        ],
+        [
+          39.22,
+          608.15
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          8,
+          69
+        ],
+        [
+          72,
+          79
+        ],
+        [
+          86,
+          128
+        ],
+        [
+          131,
+          149
+        ],
+        [
+          152,
+          245
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "皖ADB1859_plate_1.jpg"
+    }
+  ]
+}

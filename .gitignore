@@ -1,0 +1,15 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.pip-cache/
+.tmp/
+.ultralytics/
+.matplotlib/
+datasets/
+runs/
+build/dist/
+build/work/
+*.log
+*.zip
+*.7z
+

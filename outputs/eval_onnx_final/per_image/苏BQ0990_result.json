@@ -1,0 +1,71 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\yellow\\苏BQ0990.jpg",
+  "image_width": 375,
+  "image_height": 250,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "苏BQ0990",
+      "formatted": "苏B·Q0990",
+      "color": "黄牌",
+      "color_confidence": 0.9459,
+      "char_count": 7,
+      "recognition_confidence": 0.9868,
+      "detection_confidence": 0.62,
+      "box_xyxy": [
+        108.26,
+        189.45,
+        222.66,
+        224.03
+      ],
+      "quad": [
+        [
+          125.58,
+          192.57
+        ],
+        [
+          219.31,
+          191.54
+        ],
+        [
+          223.43,
+          221.41
+        ],
+        [
+          128.67,
+          223.47
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          2,
+          35
+        ],
+        [
+          39,
+          69
+        ],
+        [
+          85,
+          113
+        ],
+        [
+          117,
+          146
+        ],
+        [
+          152,
+          178
+        ],
+        [
+          185,
+          254
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "苏BQ0990_plate_1.jpg"
+    }
+  ]
+}

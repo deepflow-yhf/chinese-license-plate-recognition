@@ -1,0 +1,75 @@
+{
+  "image": "C:\\Users\\Lenovo\\Desktop\\DSH-多媒体\\test_images\\normal\\鲁A88888.jpg",
+  "image_width": 1152,
+  "image_height": 864,
+  "plate_count": 1,
+  "plates": [
+    {
+      "index": 1,
+      "text": "鲁A88888",
+      "formatted": "鲁A·88888",
+      "color": "蓝牌",
+      "color_confidence": 0.4976,
+      "char_count": 7,
+      "recognition_confidence": 0.9995,
+      "detection_confidence": 0.6915,
+      "box_xyxy": [
+        458.41,
+        399.0,
+        747.34,
+        485.21
+      ],
+      "quad": [
+        [
+          464.1,
+          397.63
+        ],
+        [
+          758.63,
+          395.42
+        ],
+        [
+          759.36,
+          492.02
+        ],
+        [
+          464.82,
+          494.22
+        ]
+      ],
+      "rectify_method": "color",
+      "char_boxes_x": [
+        [
+          0,
+          28
+        ],
+        [
+          28,
+          55
+        ],
+        [
+          55,
+          82
+        ],
+        [
+          82,
+          110
+        ],
+        [
+          110,
+          137
+        ],
+        [
+          137,
+          164
+        ],
+        [
+          164,
+          192
+        ]
+      ],
+      "valid_format": true,
+      "crop_file": "鲁A88888_plate_1.jpg"
+    }
+  ]
+}
