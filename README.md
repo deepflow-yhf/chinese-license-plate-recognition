@@ -5,6 +5,37 @@
 
 ---
 
+## 组内同学快速使用
+
+仓库地址：<https://github.com/deepflow-yhf/chinese-license-plate-recognition>  
+Release 下载：<https://github.com/deepflow-yhf/chinese-license-plate-recognition/releases/latest>
+
+### 方式 A：直接用 exe（不装 Python，推荐）
+
+1. 打开上面的 **Release** 链接，下载 `PlateRecognition_win64.zip`。
+2. 解压到任意目录（建议路径不要有空格）。
+3. 双击 `PlateRecognition.exe`。
+4. Windows 若提示“未知发布者”，点 **更多信息 → 仍要运行**。
+5. 界面里点“打开图片”，选择 `test_images/` 里的图片即可测试。
+
+> exe 是 onedir 打包，整个文件夹都要保留，不能只拿 exe 单个文件。
+
+### 方式 B：源码运行（需要 Python）
+
+```powershell
+git clone https://github.com/deepflow-yhf/chinese-license-plate-recognition.git
+cd chinese-license-plate-recognition
+
+python -m venv --system-site-packages .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+.\.venv\Scripts\python.exe run_gui.py
+```
+
+模型已经放在 `models/`，不需要另外下载；`test_images/` 里是 28 张验证图；`outputs/` 里是最终评估结果。
+
+---
+
 ## 0. 最终结果（先看这里）
 
 在用户提供的 28 张 `test_images`（蓝牌 7、绿牌 7、黄牌 7、倾斜 7）上：
